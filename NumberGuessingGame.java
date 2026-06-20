@@ -23,6 +23,8 @@ public class NumberGuessingGame extends JFrame implements ActionListener {
         setLayout(new FlowLayout());
 
         titleLabel = new JLabel("Guess a number between 1 and 100");
+        titleLabel.setFont(new Font("Arial", Font.BOLD, 18));
+        titleLabel.setForeground(Color.BLUE);
         guessField = new JTextField(10);
         guessButton = new JButton("Guess");
         newGameButton = new JButton("New Game");
